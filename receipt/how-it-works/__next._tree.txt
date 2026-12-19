@@ -1,5 +1,0 @@
-:HL["/spot-demo/receipt/_next/static/chunks/0swtbn9litsd7.css","style"]
-:HL["/spot-demo/receipt/_next/static/chunks/0t03wdvljwzlf.css","style"]
-2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"how-it-works","h":96,"c":"$Q2"}]]
-0:{"b":"MYvFeXIYovixScQ8PbcDw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
