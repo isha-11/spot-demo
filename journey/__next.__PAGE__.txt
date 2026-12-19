@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/spot-demo/journey/_next/static/chunks/2olz5zrz4lr2_.js"
+3:I[74353,["$2"],"SiteNav"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+9:"/spot-demo/journey/_next/static/chunks/03bi-ladmqzwj.js"
+a:I[74608,["$2","$9"],"TryButton"]
+b:I[22016,["$2","$9"],""]
+c:"RightCustomerWrongPage"
+d:I[53358,["$2","$9"],"$c"]
+e:I[97367,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$2"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+16:I[27201,["$2"],"IconMark"]
+:HL["/spot-demo/journey/_next/static/chunks/3k73f6a7gda44.css","style"]
+:HL["/spot-demo/journey/_next/static/chunks/2y64xy4lwptjp.css","style"]
+7:X
+8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"l9LbFW_root","data-home":true,"children":[["$","section",null,{"className":"l9LbFW_hero","aria-labelledby":"hero-h","children":[["$","p",null,{"className":"l9LbFW_eyebrow","children":"Spot · Search ad review · Northwind Coffee"}],["$","h1",null,{"id":"hero-h","className":"l9LbFW_title","children":["Right customer.",["$","br",null,{}],["$","span",null,{"children":"Wrong page."}]]}],["$","p",null,{"className":"l9LbFW_sub","children":"Spot follows a search to the ad and the page behind it, then tells you whether to block, keep or fix. Fictional data, nothing changes unless you approve."}],["$","div",null,{"className":"l9LbFW_cta","children":[["$","$La",null,{"label":"Try the demo"}],["$","$Lb",null,{"href":"/how-it-works","className":"l9LbFW_ghost","children":"How it works"}]]}]]}],["$","section",null,{"className":"l9LbFW_story","aria-label":"Follow one search from click to page","children":["$","$Ld",null,{}]}],["$","section",null,{"className":"l9LbFW_closing","aria-labelledby":"close-h","children":[["$","h2",null,{"id":"close-h","children":"See Spot work through the whole account"}],["$","$La",null,{"label":"Try the demo"}]]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/spot-demo/journey/_next/static/chunks/2y64xy4lwptjp.css","precedence":"next"}],["$","script","script-0",{"src":"/spot-demo/journey/_next/static/chunks/03bi-ladmqzwj.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$7"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/spot-demo/journey/_next/static/chunks/3k73f6a7gda44.css","precedence":"next"}],["$","script","script-0",{"src":"/spot-demo/journey/_next/static/chunks/2olz5zrz4lr2_.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"site-header","children":["$","$L3",null,{}]}],["$","main",null,{"id":"main","className":"page","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Spot: which searches are worth paying for?"}],["$","meta","1",{"name":"description","content":"Spot compares each search that triggered your ad with what you sell, what the ad promises and what the page says, then shows the evidence."}],["$","link","2",{"rel":"icon","href":"/spot-demo/journey/icon.svg?icon.3bl90dshg1mm9.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","3",{}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$7"}},"u":"$@18","b":"I3nG3B-ndnp-FBagyFsyG"}
+10:null
+7:300
+18:true
+7:C
+6:"$undefined"
+17:"$undefined"
+11:"$undefined"
