@@ -1,4 +1,4 @@
-:HL["/spot-demo/_next/static/chunks/0swtbn9litsd7.css","style"]
+:HL["/spot-demo/_next/static/chunks/3k73f6a7gda44.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"H1ju4Q_s6cYXCvbUUmhmn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"upkeWnFnSoo-7szf0OHpQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
