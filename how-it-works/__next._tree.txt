@@ -1,5 +1,5 @@
 :HL["/spot-demo/_next/static/chunks/37cyylo4zbmvt.css","style"]
-:HL["/spot-demo/_next/static/chunks/36rv-ahw_f_v4.css","style"]
+:HL["/spot-demo/_next/static/chunks/2rv_8rp36wj30.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"how-it-works","h":96,"c":"$Q2"}]]
-0:{"b":"WvkyypIkismFc0B2-tN-4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"4Ck0I3B6AO-WeUU9PkfFj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
