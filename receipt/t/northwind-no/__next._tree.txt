@@ -1,0 +1,6 @@
+:HL["/spot-demo/receipt/_next/static/chunks/0swtbn9litsd7.css","style"]
+:HL["/spot-demo/receipt/_next/static/chunks/3pf2t30igprdq.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"turnId","t":"d","k":"northwind-no","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"t","h":262240,"c":"$Q2"}]]
+0:{"b":"MYvFeXIYovixScQ8PbcDw","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
