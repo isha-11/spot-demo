@@ -32,6 +32,11 @@ a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px;
 a:hover { text-decoration-thickness: 2px; }
 button, input, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
+/* phones flash a blue box on every tap by default; show our own press instead */
+html { -webkit-tap-highlight-color: transparent; }
+a, button { touch-action: manipulation; }
+a:active, button:active { opacity: .62; }
+button, canvas { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 :focus-visible { outline: 3px solid var(--hot); outline-offset: 3px; border-radius: 4px; }
 code, pre, .mono { font-family: var(--mono); font-size: .82em; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
